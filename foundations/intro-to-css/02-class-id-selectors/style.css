@@ -1,1 +1,24 @@
-/* Add CSS Styling */
+/* CSS Styling */
+
+.class_oddNumber {
+    background-color: rgb(216, 35, 89);
+    font-family: Verdana, DejaVu Sans, sans-serif;
+}
+
+#id_secondItem {
+    color: rgb(8, 23, 231);
+    font-size: 24px;
+}   
+.class_thirdItem {
+    font-weight: bold;
+    font-size: 36px;
+}
+#id_thirdItem {
+    text-decoration: underline;
+    font-size: 24px;
+    font-weight: bold;
+}
+.class_fourthItem{
+    font-style: italic;
+    font-size: 24px;
+}
