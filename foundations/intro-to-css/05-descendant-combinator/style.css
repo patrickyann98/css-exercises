@@ -1,1 +1,7 @@
-/* Add CSS Styling */
+/*CSS Styling */
+.container .text{
+    color: rgba(177, 0, 24, 0.911);
+    font-size: 20px;
+    background-color: rgb(43, 27, 189);
+}
+
