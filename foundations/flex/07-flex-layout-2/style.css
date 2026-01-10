@@ -5,25 +5,63 @@ body {
 }
 
 .header {
-  height: 72px;
+  height: 42px;
+  font-size: 32px;
+  font-weight: 900;
   background: darkmagenta;
   color: white;
+  padding: 16px;
+  text-align: center;
 }
 
 .footer {
-  height: 72px;
+  height: 42px;
   background: #eee;
   color: darkmagenta;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .sidebar {
-  width: 300px;
+  width: 200px;
   background: royalblue;
+  flex-shrink: 0;
   box-sizing: border-box;
+  gap: 0px;
+  padding: 16px;
+  text-align: center;
 }
 
 .card {
+  width: 200px;
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
+  padding: 16px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  padding: 16px;
+  margin: 16px;
+  gap: 8px;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: row;
+  padding: 0px;
+  gap: 16px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }

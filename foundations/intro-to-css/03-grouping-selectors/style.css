@@ -1,1 +1,12 @@
 /* Add CSS Styling */
+.class_first, .class_second {
+    font-family: Helvetica, Times New Roman, sans-serif;
+    font-size: 28px;
+}
+.class_first {
+    background-color: rgb(1, 1, 29);
+    color: white;
+}
+.class_second {
+    background-color: rgb(247, 247, 22);
+}
